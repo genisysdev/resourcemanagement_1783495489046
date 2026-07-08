@@ -1,0 +1,266 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.dark .ant-table {
+  color: hsl(var(--foreground));
+}
+
+.dark .ant-pagination-item a {
+  color: hsl(var(--foreground));
+}
+
+.dark .ant-pagination-item-active {
+  background-color: hsl(var(--primary));
+  border-color: hsl(var(--primary));
+}
+
+.dark .ant-pagination-item-active a {
+  color: hsl(var(--primary-foreground));
+}
+
+.dark .ant-select-selector {
+  background-color: transparent !important;
+  border-color: hsl(var(--border)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ant-select-selection-item {
+  color: hsl(var(--foreground)) !important;
+}
+
+.selected-filter-option {
+  color: #000000; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Light mode table styles */
+.ant-table-thead > tr > th {
+  background-color: #4682c7 !important;
+  color: #ffffff !important;
+  text-transform: capitalize;
+}
+
+.ant-table-tbody > tr > td {
+  background-color: #ffffff !important;
+  color: #1f2937 !important;
+}
+
+.ant-table-tbody > tr:nth-child(even) > td {
+  background-color: #f1f5f9 !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #cfe1f9 !important;
+}
+
+/* Pagination colors */
+.ant-pagination-item-active {
+  background-color: #4682c7 !important;
+  border-color: #4682c7 !important;
+}
+
+.ant-pagination-item-active a {
+  color: #ffffff !important;
+}
+
+.ant-pagination-item a {
+  color: #1f2937 !important;
+}
+
+.ant-table-filter-trigger svg {
+  fill: #ffffff !important;
+}
+
+.ant-table-filter-trigger.active svg {
+  fill: #ffcd29 !important;
+}
+
+.ant-table-expanded-row > td {
+  background-color: #f9fafb !important;
+  color: #1f2937 !important;
+}
+
+/* Dark mode table */
+.dark .ant-table-wrapper,
+.dark .ant-table {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ant-table-thead > tr > th {
+  background-color: #4682c7 !important;
+  color: #ffffff !important;
+  border-color: hsl(var(--border));
+}
+
+.dark .ant-table-tbody > tr > td {
+  background-color: hsl(var(--card)) !important;
+  color: hsl(var(--foreground)) !important;
+  border-color: hsl(var(--border));
+}
+
+.dark .ant-table-tbody > tr:hover > td {
+  background-color: hsl(var(--accent)) !important;
+}
+
+.dark .ant-table-expanded-row > td {
+  background-color: hsl(var(--card)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ant-pagination-item a {
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ant-pagination-item-active {
+  background-color: #4682c7 !important;
+  border-color: #4682c7 !important;
+}
+
+.dark .ant-pagination-item-active a {
+  color: #ffffff !important;
+}
+
+/* Prevent Practice column wrap */
+.nowrap-cell {
+  white-space: nowrap;
+}
+
+/* Practice column fix */
+.ant-table-tbody > tr > td:nth-child(4),
+.ant-table-thead > tr > th:nth-child(4) {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 240px !important;
+  width: 240px !important;
+}
+
+.ant-table-cell.practice-column {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px !important;
+  width: 240px !important;
+}
+
+/* Header label and filter layout */
+.ant-table-column-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px !important;
+}
+
+/* Center header label + filter icon */
+.ant-table-column-sorters {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 2px !important;
+}
+.nested-table .ant-table-thead > tr > th {
+  background-color: #c0b2b2 !important;
+  color: #050505 !important;
+  font-weight: 600;
+}
+
+.dark input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+/* Ant Design Dropdown in Dark Mode */
+.dark .ant-dropdown {
+  background-color: hsl(var(--popover)) !important;
+  color: hsl(var(--foreground)) !important;
+  border: 1px solid hsl(var(--border)) !important;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.dark .ant-dropdown-menu-item {
+  color: hsl(var(--foreground)) !important;
+  background-color: transparent !important;
+}
+
+.dark .ant-dropdown-menu-item:hover {
+  background-color: hsl(var(--accent)) !important;
+}
+/* Ant Design Dropdown in Light Mode */
+.ant-dropdown {
+  background-color: #fff !important;
+  color: #1f2937 !important;
+  border: 1px solid #e5e7eb !important;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.ant-dropdown-menu-item:hover {
+  background-color: #f1f5f9 !important;
+}
+.ant-dropdown {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+input[type="checkbox"]:checked + span {
+  background-color: #22c55e !important;
+}
+input[type="checkbox"]:disabled:checked + span {
+  background-color: #22c55e !important;
+}

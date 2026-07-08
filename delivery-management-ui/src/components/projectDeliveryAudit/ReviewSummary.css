@@ -1,0 +1,42 @@
+.delivery-summary-page {
+    display: flex;
+    flex-direction: column;
+    padding: 4px;
+    box-sizing: border-box;
+}
+
+.table-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.scrollable-table-container {
+    overflow: auto;
+    flex: 1;
+}
+
+.two-line-ellipsis {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4em;
+    max-height: 2.8em;
+    white-space: normal;
+}
+
+.pagination-bar {
+    margin-top: 16px;
+}
+.project-link {
+  color: #1890ff; /* optional: match Ant Design primary link color */
+  text-decoration: none;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}

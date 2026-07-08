@@ -1,0 +1,38 @@
+/* ProjectWeeklyUpdates.css */
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.status-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.status-list li {
+  background: #f9f9f9;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.field{
+  /* background-color: #0096d6; */
+  /* background-color: #297ea2;
+   */
+   background-color: #6495ED;
+  color: white;
+}

@@ -1,0 +1,22 @@
+export interface Dashboard {
+    totalEmployeeCount: number,
+    totalBillableCount: number,
+    bench: number,
+    blocked: number,
+    unassigned: number,
+    practice: number,
+    totalBilledFTE: number,
+    billableUtilization: number,
+    billedHeadcount: number,
+    year: number,
+    month: number,
+    totalNonBillable?: number,
+    totalNonBillableEmployeeCount?: number,
+    partiallyBilled?: number,
+    billed?: number,
+    peopleUtilization: number,
+    internal: number,
+    exits: number,
+    unbilledResignedCount:number,
+    billedResignedCount:number
+}

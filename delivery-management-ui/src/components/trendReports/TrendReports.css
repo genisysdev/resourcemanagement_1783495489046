@@ -1,0 +1,18 @@
+.trend-reports-container {
+    display: inline-flex;
+    flex-direction: row; /* Change to row to display charts in columns */
+    justify-content: space-around; /* Distribute space between the charts */
+    flex-wrap: wrap; /* Allow wrapping in case the screen is narrow */
+}
+
+.chart {
+    margin: 10px;
+    flex: 1; /* This makes each chart take equal space */
+    max-width: 400px; /* Optional: Set a maximum width for each chart */
+    min-width: 300px; /* Optional: Set a minimum width for responsive design */
+}
+
+.chart_heading{
+    font-weight: bolder;
+    text-align: center;
+}

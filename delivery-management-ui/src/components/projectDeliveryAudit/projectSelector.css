@@ -1,0 +1,12 @@
+/* Optional: DynamicSelect.css */
+.custom-select .ant-select-selection-search-input {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+.custom-select .ant-select-selection-item {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
